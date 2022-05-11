@@ -1,10 +1,6 @@
-# Know about the members
-## Engineering exploration 
-### Group 9 - J division 
-
+### Know about the members
+Engineering exploration Group 9 - J division 
 ***
-
-
 group 9 welcomes you!!!
 
 | S. no. | student name | USN | 
