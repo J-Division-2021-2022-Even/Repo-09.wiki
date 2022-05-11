@@ -1,5 +1,5 @@
 # Yoga Guru
-### Need statement:<br/>
+## Need statement:<br/>
 “A yoga center and publication in Hubballi need artifacts to display the yoga patterns on their premises”
 ***
 **Introduction to robot**<br/>
@@ -23,7 +23,7 @@ Yoga helps in relieving stress and improves strength, balance and flexibility.<b
 <br/> fig 2: simple yoga poses [[2]](https://stock.adobe.com/images/eagle-sequence-and-balancing-yoga-asanas-set-illustration-stylized-woman-practicing-standing-balance-poses/287879573) [[3]](https://www.hopkinsmedicine.org/health/wellness-and-prevention/9-benefits-of-yoga)
 <br/>
 ***
-### Components used <br/>
+## Components used <br/>
 
 |s.no|components used (electrical and mechanical)|Principle|Function|links|
 |--|----|--------|-----|----|
