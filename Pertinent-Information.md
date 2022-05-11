@@ -6,9 +6,7 @@
 A robot is a machine especially one programmable by a computer capable of carrying out a complex series of actions automatically. A robot can be guided by an external control device, or the control may be embedded within. Robots may be constructed to evoke human form, but most robots are task-performing machines, designed with an emphasis on stark functionality, rather than expressive aesthetics. <br />
 ![robo](https://github.com/J-Division-2021-2022-Even/Repo-09/blob/main/robo%202.jpeg)<br />Fig 1: simple robot [[1]](https://www.techtarget.com/searchenterpriseai/definition/robot)<br />
 As specified by our need statement, the robot required here is a motion-driven yoga bot and the components required to build it are listed in the further document.
-
 ***
-
 **Why a robot for display?**<br />
 For the display of yoga poses, Clay models or sticks can be used, <br />
 Paintings can be displayed showing a 2d view of the yoga pose <br />
@@ -16,12 +14,13 @@ BUT, A **yoga guru** robot can illustrate yoga postures can instruct using sound
 
 ***
 
-**Why yoga?**
-Yoga helps in relieving stress and improves strength, balance and flexibility.<br />
+**Why yoga?**<br/>
+Yoga helps in relieving stress and improves strength, balance and flexibility.<br />Yoga relaxes you, to help you sleep better.<br/>
+
 
 **Aasanas**
 ![simple yogasanas](https://github.com/J-Division-2021-2022-Even/Repo-09/blob/main/yoga%201.jpeg)
-<br/> fig 2: simple yoga poses [[2]](https://stock.adobe.com/images/eagle-sequence-and-balancing-yoga-asanas-set-illustration-stylized-woman-practicing-standing-balance-poses/287879573)
+<br/> fig 2: simple yoga poses [[2]](https://stock.adobe.com/images/eagle-sequence-and-balancing-yoga-asanas-set-illustration-stylized-woman-practicing-standing-balance-poses/287879573) [[3]](https://www.hopkinsmedicine.org/health/wellness-and-prevention/9-benefits-of-yoga)
 <br/>
 ***
 ### Components used <br/>
