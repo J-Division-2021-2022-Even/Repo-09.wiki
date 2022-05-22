@@ -1,7 +1,6 @@
 # Yoga Guru
-## Need statement:<br/>
-“A yoga center and publication in Hubballi need artifacts to display the yoga patterns on their premises”
-***
+## Ideas
+
 **Introduction to robot**<br/>
 A robot is a machine especially one programmable by a computer capable of carrying out a complex series of actions automatically. A robot can be guided by an external control device, or the control may be embedded within. Robots may be constructed to evoke human form, but most robots are task-performing machines, designed with an emphasis on stark functionality, rather than expressive aesthetics. <br />
 ![robo](https://github.com/J-Division-2021-2022-Even/Repo-09/blob/main/robo%202.jpeg)<br />Fig 1: simple robot [[1]](https://www.techtarget.com/searchenterpriseai/definition/robot)<br />
