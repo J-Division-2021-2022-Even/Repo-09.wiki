@@ -3,9 +3,9 @@
 |-|-|-|-|-|-|
 |Safety|9|+|Datum|-|0|
 |Ease of use|6|0|Datum|0|0|
-|Poratbility|4|0|Datum|+|0|
+|Portability|4|0|Datum|+|0|
 |Cost|5|0|Datum|0|+|
-|Weight|7|+|Datum|-|-|0|
+|Weight|7|+|Datum|--|-|0|
 |Aesthetics|7|+|Datum|-|0|
 |Dimensions|3|0|Datum|0|0|
 |Durability|8|+|Datum|-|-|
