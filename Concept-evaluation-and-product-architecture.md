@@ -15,6 +15,20 @@
 
 ## 5.1 Justifications for the score given
 
+Objectives | Weights
+-- | --
+Safety | 9
+Ease of use | 6
+Weight | 7
+Dimensions | 3
+Portability | 4
+Durability | 8
+Cost | 5
+
+<!--EndFragment-->
+</body>
+</html>
+
 ## 5.2 Selected design
 
 ## 5.3 Product architecture
