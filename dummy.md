@@ -1,17 +1,30 @@
 # heading 1
 
-abcdefg
+
 
 ## aaaa
-abcdefg
+abcdefg  **abcdefg**   _abcdefg_
 
 ## bbbb
-abcdefg
+objective|weight
+--|--
+safety
 
 ## yyyy
 abcdefg
 
 # kkkkk
+
+Objectives | Weights
+-- | --
+Safety | 9
+Ease of use | 6
+Weight | 7||
+Dimensions | 3
+Portability | 4
+Durability | 8
+Cost | 5
+
 
 ## hhhhh
 
