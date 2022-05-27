@@ -12,9 +12,7 @@
 |- score| |0-| |31-|15-|
 |Total score| |24+| |27-|10-|
 
-
 ## 5.1 Justifications for the score given
-
 
 ## 5.2 Selected design
 
