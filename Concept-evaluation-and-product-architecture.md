@@ -15,36 +15,40 @@
 ## 5.1 Justifications for the score given
 Design|Objective | Score Allocated | Justification for the Score
 -- |-- | -- | --
-|Safety | 9+ | The motors are housed outside the body and hence safe to use
-|Ease of Use | 0 | No complications are involved in providing the input to the robot
-|Portability | 4+ | Easier due to housed motors
-|weight | 7- | Quiet heavy
-|dimensions | 0 | remains the same as a datum
-|durability | 8++ | less damage to motors as they are not exposed
-|Cost | 0 | remains the same as a datum
-|Safety | Datum | It is safe
-|Ease of Use | Datum | It is easy to use
-|Portability | Datum | It is portable
-|weight | Datum | It is light in weight
-|dimensions | Datum | Ideal size
-|durability | Datum | It is durable enough
-|Cost | Datum | It is less affordable
-|Safety | 9+ | Safe due to curved edges of the cylinder
-|Ease of Use | 0 | Quiet difficult because of voice input
-|Portability | 4- | Hard to move as it is heavy
-|weight | 7-- | Heavy due to the use of wood as a platform
-|dimensions | 0 | Ideal size
-|durability | 8++ | Very durable
-|Cost | 5- | Very costly because of wood
-|Safety | 9- | Less safe due to sharp edges
-|Ease of Use | 0 | It is easy to use
-|Portability | 0 | It is portable
-|weight | 7++ | Lighter in weight
-|dimensions | 3- | comparatively big
-|durability | 8- | Less durable due to the use of shafts
-|Cost | 5+ | Cheaper
+|1.|Safety | 9+ | The motors are housed outside the body and hence safe to use
+||Ease of Use | 0 | No complications are involved in providing the input to the robot
+||Portability | 4+ | Easier due to housed motors
+||weight | 7- | Quiet heavy
+||dimensions | 0 | remains the same as a datum
+||durability | 8++ | less damage to motors as they are not exposed
+||Cost | 0 | remains the same as a datum
+|2.|Safety | Datum | It is safe
+||Ease of Use | Datum | It is easy to use
+||Portability | Datum | It is portable
+||weight | Datum | It is light in weight
+||dimensions | Datum | Ideal size
+||durability | Datum | It is durable enough
+||Cost | Datum | It is less affordable
+|3.|Safety | 9+ | Safe due to curved edges of the cylinder
+||Ease of Use | 0 | Quiet difficult because of voice input
+||Portability | 4- | Hard to move as it is heavy
+||weight | 7-- | Heavy due to the use of wood as a platform
+||dimensions | 0 | Ideal size
+||durability | 8++ | Very durable
+||Cost | 5- | Very costly because of wood
+|4.|Safety | 9- | Less safe due to sharp edges
+||Ease of Use | 0 | It is easy to use
+||Portability | 0 | It is portable
+||weight | 7++ | Lighter in weight
+||dimensions | 3- | comparatively big
+||durability | 8- | Less durable due to the use of shafts
+||Cost | 5+ | Cheaper
 
 ## 5.2 Selected design
+
+![1PmL8vN-vB5_dbipD7Z8MuGkDzIR3TMdtGcMBCw--](https://user-images.githubusercontent.com/105000593/170724837-6a24d7b1-2553-4c96-82e1-0717d3e5ea0d.jpg)
+
+
 
 ## 5.3 Product architecture
 
