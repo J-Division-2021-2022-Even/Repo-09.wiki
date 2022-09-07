@@ -1,5 +1,4 @@
 **Contents** <br/>
-Home <br/>
 #Yoga Guru **" YogaGenZee "** <br/>
 1. Team information <br/>
 2. Gathering pertinent information <br/>
