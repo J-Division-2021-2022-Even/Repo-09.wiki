@@ -8,5 +8,5 @@
 6.1. Virtual implementation <br/>
 6.2. Resource Specification <br/>
 7. Physical implementation <br/>
-Worksheet
-!!!Thank you!!! <br/>
+8. Worksheet <br/>
+Thank you! <br/>
