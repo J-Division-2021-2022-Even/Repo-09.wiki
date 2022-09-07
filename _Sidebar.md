@@ -1,6 +1,6 @@
-Contents <br/>
+**Contents** <br/>
 Home <br/>
-#Yoga Guru: " YogaGenZee " <br/>
+#Yoga Guru **" YogaGenZee "** <br/>
 1. Team information <br/>
 2. Gathering pertinent information <br/>
 3. Problem definition <br/>
