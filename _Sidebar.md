@@ -10,7 +10,7 @@
 
 4. Concept generation 
 
-5. Concept evaluation and product architecture <br/>
+5. Concept evaluation and product architecture
 
 6.1. Virtual implementation 
 
