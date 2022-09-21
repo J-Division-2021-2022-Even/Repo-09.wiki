@@ -1,6 +1,7 @@
 Thank you for visiting our repository.
 
-![Final photo](https://github.com/J-Division-2021-2022-Even/Repo-09/blob/main/final%20photo%201.jpg)
+![W final image 1](https://user-images.githubusercontent.com/105000593/191501749-81e62871-e563-40e4-a83d-f2851192d642.jpeg)
+
 
 
 
